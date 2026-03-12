@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+*.log
+node_modules/
+target/
+.DS_Store
+Backend/target/
+Frontend/node_modules/
+Frontend/dist/
+Backend/uploads/
